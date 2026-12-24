@@ -1,0 +1,3 @@
+Source Han Sans SC Regular
+https://raw.githubusercontent.com/adobe-fonts/source-han-sans/release/OTF/SimplifiedChinese/SourceHanSansSC-Regular.otf
+https://raw.githubusercontent.com/adobe-fonts/source-han-sans/release/LICENSE.txt
